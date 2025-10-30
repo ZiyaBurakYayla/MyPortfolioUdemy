@@ -1,0 +1,42 @@
+﻿@model Portfolio
+
+@{
+    ViewData["Title"] = "UpdatePortfolio";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Portfolyo</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Portfolyo Güncelleme</div>
+                    </div>
+                    <div class="card-body">
+                        <form method="post">
+                            <input type="hidden" asp-for="PortfolioId" />
+                            <input class="form-control" type="text" asp-for="Title" />
+                            <br />
+                            <input class="form-control" type="text" asp-for="SubTitle" />
+                            <br />
+                            <input class="form-control" type="text" asp-for="ImageUrl" />
+                            <br />
+                            <input class="form-control" type="text" asp-for="Url" />
+                            <br />
+                            <input class="form-control" type="text" asp-for="Description" />
+                            <br />
+                            <button class="btn btn-primary" type="submit">Portfolyo Güncelle</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+

@@ -1,0 +1,32 @@
+﻿@model ToDoList
+@{
+    ViewData["Title"] = "ToDoListDetails";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+<input type="hidden" asp-for="ToDoListId" />
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Yapılacak Detay</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="card-sub">
+                            İçerik(Başlık) : @Model.Title
+                            <br />
+                            Tarih : @Model.Date.ToShortDateString()
+                            <br />
+                            Yapılma Durumu : @(Model.Status ? "Yapıldı" : "Yapılmadı")
+                        </div>
+                        <div>
+                            <a href="/ToDoList/Index/" class="btn btn-success">Yapılacaklar sayfasına git</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+

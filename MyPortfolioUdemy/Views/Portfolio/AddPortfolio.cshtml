@@ -1,0 +1,39 @@
+﻿
+@{
+    ViewData["Title"] = "AddPortfolio";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Portfolyo</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Portfolyo Ekleme</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-sub">
+                            Portfolyo ile ilgili ekleme işlemlerini aşağıdaki panelden yapabilirsiniz
+                        </div>
+                        <form method="post">
+                            <input class="form-control" type="text" name="Title" placeholder="Portfolyo başlığını yazınız" />
+                            <br />
+                            <input class="form-control" type="text" name="SubTitle" placeholder="Alt başlığı giriniz" />
+                            <br />
+                            <input class="form-control" type="text" name="ImageUrl" placeholder="Resim Url'sini giriniz" />
+                            <br />
+                            <input class="form-control" type="text" name="Url" placeholder="Url'yi giriniz giriniz" />
+                            <br />
+                            <input class="form-control" type="text" name="Description" placeholder="Açıklamayı giriniz" />
+                            <br />
+                            <button class="btn btn-primary" type="submit">Portfolyo Ekle</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

@@ -1,0 +1,38 @@
+﻿@model SocialMedia
+
+@{
+    ViewData["Title"] = "UpdateSocialMedia";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Sosyal Medya</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Sosyal Medya Güncelleme</div>
+                    </div>
+                    <div class="card-body">
+                        <form method="post">
+                            <input type="hidden" asp-for="SocialMediaId" />
+                            <input class="form-control" type="text" asp-for="Title" />
+                            <br />
+                            <input class="form-control" type="text" asp-for="Url" />
+                            <br />
+                            <input class="form-control" type="text" asp-for="Icon" />
+                            <br />
+                            <button class="btn btn-primary" type="submit">Sosyal Medya Güncelle</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+

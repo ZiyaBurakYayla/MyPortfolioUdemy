@@ -1,0 +1,35 @@
+﻿@model About
+@{
+    ViewData["Title"] = "UpdateAbout";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Hakkımda</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Hakkımda Güncelleme</div>
+                    </div>
+                    <div class="card-body">
+                        <form method="post">
+                            <input type="hidden" asp-for="AboutId" />
+                            <input class="form-control" type="text" asp-for="Title" />
+                            <br />
+                            <input class="form-control" type="text" asp-for="SubDescription" />
+                            <br />
+                            <input class="form-control" type="text" asp-for="Details" />
+                            <br />
+                            <button class="btn btn-primary" type="submit">Hakkımda Güncelle</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+

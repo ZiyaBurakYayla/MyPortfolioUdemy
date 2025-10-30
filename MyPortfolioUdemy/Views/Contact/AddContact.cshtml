@@ -1,0 +1,43 @@
+﻿
+@{
+    ViewData["Title"] = "AddContact";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">İletişim</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">İletişim bilgisi Ekleme</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-sub">
+                            İletişim bilgileri ile ilgili ekleme işlemlerini aşağıdaki panelden yapabilirsiniz
+                        </div>
+                        <form method="post">
+                            <input class="form-control" type="text" name="Title" placeholder="Hakkımda başlığını yazınız" />
+                            <br />
+                            <input class="form-control" type="text" name="Description" placeholder="Açıklamayı giriniz" />
+                            <br />
+                            <input class="form-control" type="tel" name="PhoneNo1" placeholder="Telefon No 1'i giriniz" />
+                            <br />
+                            <input class="form-control" type="tel" name="PhoneNo2" placeholder="Telefon No 2'i  giriniz" />
+                            <br />
+                            <input class="form-control" type="email" name="Email1" placeholder="Mail 1'i  giriniz" />
+                            <br />
+                            <input class="form-control" type="email" name="Email2" placeholder="Mail 2'i  giriniz" />
+                            <br />
+                            <input class="form-control" type="text" name="Address" placeholder="Adresi giriniz" />
+                            <br />
+                            <button class="btn btn-primary" type="submit">İletişim bilgisi Ekle</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

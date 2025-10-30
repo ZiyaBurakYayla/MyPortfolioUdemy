@@ -1,0 +1,47 @@
+﻿@model Contact
+
+@{
+    ViewData["Title"] = "UpdateContact";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">İletişim</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">İletişim Bilgisi Güncelleme</div>
+                    </div>
+                    <div class="card-body">
+                        <form method="post">
+                            <input type="hidden" asp-for="ContactId" />
+                            <input class="form-control" type="text" asp-for="Title" />
+                            <br />
+                            <input class="form-control" type="text" asp-for="Description" />
+                            <br />
+                            <input class="form-control" type="tel" asp-for="PhoneNo1" />
+                            <br />
+                            <input class="form-control" type="tel" asp-for="PhoneNo2" />
+                            <br />
+                            <input class="form-control" type="email" asp-for="Email1" />
+                            <br />
+                            <input class="form-control" type="email" asp-for="Email2" />
+                            <br />
+                            <input class="form-control" type="text" asp-for="Address" />
+                            <br />
+                            <button class="btn btn-primary" type="submit">İletişim bilgisi Güncelle</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+

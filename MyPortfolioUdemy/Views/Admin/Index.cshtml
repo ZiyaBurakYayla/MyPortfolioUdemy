@@ -1,0 +1,56 @@
+﻿@model List<Admin>
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Admin Lİstesi</h4>
+        <div class="row">
+        </div>
+        <div class="col-md-12">
+            <div class="card card-stats">
+                <div class="card-body">
+                    <p class="fw-bold mt-1"></p>
+                    @foreach (var item in Model)
+                    {
+                        <a href="/Admin/DeleteAdmin/@item.AdminId" class="btn btn-danger">Sil</a>
+                        <a href="/Admin/UpdateAdmin/@item.AdminId" class="btn btn-success">Güncelle</a>
+                        <div class="row">
+                            <div class="col-5">
+                                <div class="icon-big text-center icon-warning">
+                                    <i class="	la la-user text-warning"></i>
+                                </div>
+                            </div>
+                            <div class="col-7 d-flex align-items-center">
+                                <div class="numbers">
+                                    <p class="card-category">Kullanıcı Adı</p>
+                                    <h4 class="card-title">@item.UserName</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-5">
+                                <div class="icon-big text-center">
+                                    <i class="la la-key text-primary"></i>
+                                </div>
+                            </div>
+                            <div class="col-7 d-flex align-items-center">
+                                <div class="numbers">
+                                    <p class="card-category">Şifre</p>
+                                    <h4 class="card-title">@item.Password</h4>
+                                </div>
+                            </div>
+                        </div>                       
+                        <hr />
+                    }
+                </div>
+                <a href="/Admin/AddAdmin/" class="btn btn-info">Admin Ekle</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+

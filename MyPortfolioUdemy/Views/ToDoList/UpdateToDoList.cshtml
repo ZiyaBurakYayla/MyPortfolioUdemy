@@ -1,0 +1,33 @@
+﻿@model ToDoList
+@{
+    ViewData["Title"] = "UpdateToDoList";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Yapılacaklar</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Yapılacak Güncelleme</div>
+                    </div>
+                    <div class="card-body">
+                        <form method="post">
+                            <input type="hidden" asp-for="ToDoListId" />
+                            <input class="form-control" type="text" asp-for="Title"  />
+                            <br />
+                            <input class="form-control" type="date" asp-for="Date" />
+                            <br />
+                            <input class="form-control" type="text" asp-for="ImageUrl"  />
+                            <br />
+                            <button class="btn btn-primary" type="submit">Yapılacak Güncelle</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

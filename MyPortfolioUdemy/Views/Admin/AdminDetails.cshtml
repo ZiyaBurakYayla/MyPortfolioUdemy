@@ -1,0 +1,50 @@
+﻿@model Admin
+@{
+    ViewData["Title"] = "AdminDetails";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+<input type="hidden" asp-for="AdminId" />
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Profilim</h4>
+        <div class="row">
+        </div>
+        <div class="col-md-12">
+            <div class="card card-stats">
+                <div class="card-body">
+                    <p class="fw-bold mt-1"></p>
+                    <div class="row">
+                        <div class="col-5">
+                            <div class="icon-big text-center icon-warning">
+                                <i class="	la la-user text-warning"></i>
+                            </div>
+                        </div>
+                        <div class="col-7 d-flex align-items-center">
+                            <div class="numbers">
+                                <p class="card-category">Kullanıcı Adı</p>
+                                <h4 class="card-title">@Model.UserName</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-5">
+                            <div class="icon-big text-center">
+                                <i class="la la-key text-primary"></i>
+                            </div>
+                        </div>
+                        <div class="col-7 d-flex align-items-center">
+                            <div class="numbers">
+                                <p class="card-category">Şifre</p>
+                                <h4 class="card-title">@Model.Password</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+

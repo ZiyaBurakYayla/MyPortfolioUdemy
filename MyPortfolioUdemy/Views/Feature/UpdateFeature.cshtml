@@ -1,0 +1,34 @@
+﻿@model Feature
+@{
+    ViewData["Title"] = "UpdateFeature";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Öne Çıkan Alan</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Öne Çıkan Güncelleme Yeri</div>
+                    </div>
+                    <div class="card-body">
+                        <form method="post">
+                            <input type="hidden" asp-for="FeatureId" />
+                            <input class="form-control" type="text" asp-for="Title" />
+                            <br />
+                            <input class="form-control" type="text" asp-for="Description" />
+                            <br />
+                            <button class="btn btn-primary" type="submit">Öne Çıkan Güncelle</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+

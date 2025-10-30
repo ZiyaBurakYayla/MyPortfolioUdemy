@@ -1,0 +1,35 @@
+﻿
+@{
+    ViewData["Title"] = "AddToDoList";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Yapılacaklar</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Yapılacak Ekleme</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-sub">
+                            Yapılacaklarla ilgili ekleme işlemlerini aşağıdaki panelden yapabilirsiniz
+                        </div>
+                        <form method="post">
+                            <input class="form-control" type="text" name="Title" placeholder="İçeriği yazınız" />
+                            <br />
+                            <input class="form-control" type="date" name="Date" placeholder="Tarihi giriniz" />
+                            <br />
+                            <input class="form-control" type="text" name="ImageUrl" placeholder="Icon Url'sini giriniz" />
+                            <br />
+                            <button class="btn btn-primary" type="submit">Yapılacak Ekle</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

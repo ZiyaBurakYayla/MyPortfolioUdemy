@@ -1,0 +1,35 @@
+﻿
+@{
+    ViewData["Title"] = "AddSocialMedia";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Sosyal Medya</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Sosyal Medya Ekleme</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-sub">
+                            Sosyal Medya ile ilgili ekleme işlemlerini aşağıdaki panelden yapabilirsiniz
+                        </div>
+                        <form method="post">
+                            <input class="form-control" type="text" name="Title" placeholder="Hakkımda başlığını yazınız" />
+                            <br />
+                            <input class="form-control" type="text" name="Url" placeholder="Linki giriniz" />
+                            <br />
+                            <input class="form-control" type="text" name="Icon" placeholder="Iconu giriniz" />
+                            <br />
+                            <button class="btn btn-primary" type="submit">Sosyal Medya Ekle</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

@@ -1,0 +1,52 @@
+﻿@model List<Skill>
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+@{
+	string renk = "";
+}
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Yeteneklerim</h4>
+        <div class="row">
+        </div>
+		<div class="col-md-12">
+			<div class="card">
+				<div class="card-body">
+					@foreach (var item in Model)
+					{
+						<div class="progress-card">
+							<div class="d-flex justify-content-between mb-1">
+								<span class="text-muted">@item.Title</span>
+								<span class="text-muted fw-bold"> @item.Value </span>
+							</div>
+							@if (item.Value >= 75)
+							{
+                                renk = "bg-success";
+							}
+                            else if (item.Value >= 50)
+							{
+								renk = "bg-warning";
+							}
+							else
+							{
+                                renk = "bg-danger";
+							}
+							<div class="progress mb-2" style="height: 7px;">
+								<div class="progress-bar @renk" role="progressbar" style="width: @item.Value%" aria-valuenow="@item.Value" aria-valuemin="0" aria-valuemax="100" data-toggle="tooltip" data-placement="top" title="@item.Value%"></div>
+							</div>
+						</div>
+					<div>
+						<a href="/Skill/DeleteSkill/@item.SkillId" class="btn btn-danger">Sil</a>
+						<a href="/Skill/UpdateSKill/@item.SkillId" class="btn btn-success">Güncelle</a>
+					</div>
+				}
+				</div>
+				<a href="/Skill/AddSkill/" class="btn btn-info">Yetenek Ekle</a>
+			</div>
+		</div>
+    </div>
+</div>
+
